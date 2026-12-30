@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+*.swp
+
+# Node / build output
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+*.log
+.env*
+.cache/
+*.tmp
+Thumbs.db
+.vscode/
+.idea/
