@@ -27,9 +27,6 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 
-For the full setup, the validation scenarios (V1–V16) and the dev-only URL flags, see
-[specs/001-mahjong-learning-platform/quickstart.md](specs/001-mahjong-learning-platform/quickstart.md).
-
 The end-to-end tests also need the Playwright browsers:
 `npx playwright install --with-deps chromium webkit firefox`.
 
